@@ -1,0 +1,509 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+    --primary: #6955e8;
+    --primary-dark: #5040c7;
+    --text: #19172a;
+    --muted: #77758a;
+    --border: #e9e8f0;
+    --background: #f7f7fc;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.navbar {
+    height: 76px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+}
+
+.logo {
+    text-decoration: none;
+    color: var(--text);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 29px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.back-link {
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    color: var(--primary);
+}
+
+.main-container {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 65px 20px 30px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.intro h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0;
+    letter-spacing: -1.5px;
+}
+
+.intro h1 span,
+#result h2 span {
+    color: var(--primary);
+}
+
+.intro p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 530px;
+    margin: auto;
+}
+
+.estimator-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 38px;
+    box-shadow: 0 15px 50px rgba(40, 30, 100, 0.05);
+}
+
+.progress-section {
+    margin-bottom: 40px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+#progress-percent {
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.progress-track {
+    width: 100%;
+    height: 6px;
+    background: #efedf8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 20%;
+    height: 100%;
+    background: var(--primary);
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.step-number {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.form-step h2,
+#result h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 27px;
+    margin-top: 12px;
+    letter-spacing: -0.5px;
+}
+
+.step-description,
+.result-description {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 8px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.option-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.option-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: 0.2s;
+    position: relative;
+}
+
+.option-card input,
+.budget-option input,
+.timeline-option input {
+    position: absolute;
+    opacity: 0;
+}
+
+.option-card:hover,
+.feature-option:hover,
+.budget-option:hover,
+.timeline-option:hover {
+    border-color: var(--primary);
+    background: #faf9ff;
+}
+
+.option-card:has(input:checked),
+.feature-option:has(input:checked),
+.budget-option:has(input:checked),
+.timeline-option:has(input:checked) {
+    border-color: var(--primary);
+    background: #f4f1ff;
+    box-shadow: 0 0 0 1px var(--primary);
+}
+
+.option-icon {
+    font-size: 27px;
+}
+
+.option-card strong {
+    font-size: 15px;
+}
+
+.option-card small {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.feature-option {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    position: relative;
+    transition: 0.2s;
+}
+
+.feature-option input {
+    position: absolute;
+    opacity: 0;
+}
+
+.budget-options,
+.timeline-options {
+    display: grid;
+    gap: 13px;
+}
+
+.budget-option {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 19px;
+    cursor: pointer;
+    position: relative;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.timeline-option {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 17px;
+    cursor: pointer;
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    font-size: 14px;
+    position: relative;
+    transition: 0.2s;
+}
+
+.timeline-option span {
+    font-size: 21px;
+}
+
+.contact-fields {
+    display: grid;
+    gap: 18px;
+}
+
+.contact-fields label {
+    font-size: 13px;
+    font-weight: 700;
+    display: grid;
+    gap: 8px;
+}
+
+.contact-fields input,
+.contact-fields textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    background: #fcfcff;
+    border-radius: 9px;
+    padding: 14px;
+    outline: none;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.contact-fields input:focus,
+.contact-fields textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(105, 85, 232, 0.1);
+}
+
+.contact-fields input::placeholder,
+.contact-fields textarea::placeholder {
+    color: #aaa8b6;
+}
+
+.form-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid var(--border);
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 14px 24px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border: 1px solid var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: white;
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.btn-secondary:hover {
+    background: #f4f2fb;
+}
+
+.form-step {
+    display: none;
+    animation: appear 0.3s ease;
+}
+
+.form-step.active {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#result {
+    text-align: center;
+    animation: appear 0.4s ease;
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #e5f8ee;
+    color: #159451;
+    font-size: 32px;
+    margin: 0 auto 20px;
+}
+
+.summary-content {
+    text-align: left;
+    margin-top: 28px;
+    display: grid;
+    gap: 12px;
+}
+
+.summary-row {
+    padding: 15px;
+    background: #faf9ff;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.summary-row small {
+    color: var(--muted);
+    display: block;
+    margin-bottom: 7px;
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.summary-row strong {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.estimate-box {
+    background: #f4f1ff;
+    padding: 25px;
+    margin-top: 22px;
+    border-radius: 12px;
+}
+
+.estimate-box > span {
+    font-size: 11px;
+    color: var(--primary);
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.estimate-box h2 {
+    margin: 12px 0;
+}
+
+.estimate-box p {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.estimate-box small {
+    display: block;
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.result-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.footer-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 30px;
+    line-height: 1.6;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 5%;
+        height: 65px;
+    }
+
+    .main-container {
+        padding: 40px 14px 25px;
+    }
+
+    .estimator-card {
+        padding: 23px 17px;
+    }
+
+    .intro h1 {
+        font-size: 34px;
+    }
+
+    .option-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-step h2 {
+        font-size: 23px;
+    }
+
+    .form-navigation button {
+        flex: 1;
+        padding: 13px 10px;
+    }
+
+    .result-actions button {
+        width: 100%;
+    }
+}

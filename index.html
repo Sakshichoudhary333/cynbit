@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover your software project requirements and get an indicative project estimate with Cynbit.">
+    <title>Project Estimator | Cynbit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">cynbit<span>.</span></a>
+        <a href="https://www.cynbit.in/" class="back-link">← Back to Cynbit</a>
+    </header>
+
+    <main class="main-container">
+
+        <section class="intro">
+            <span class="eyebrow">PROJECT DISCOVERY TOOL</span>
+            <h1>Let's build something <span>amazing.</span></h1>
+            <p>Tell us about your idea. We'll help you understand
+               the scope, estimated budget and timeline.</p>
+        </section>
+
+        <section class="estimator-card">
+
+            <div class="progress-section">
+                <div class="progress-info">
+                    <span id="step-label">STEP 1 OF 5</span>
+                    <span id="progress-percent">20% completed</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <form id="project-form">
+
+                <!-- STEP 1 -->
+                <div class="form-step active">
+                    <span class="step-number">01 / PROJECT TYPE</span>
+                    <h2>What do you want to build?</h2>
+                    <p class="step-description">Choose the type of project you have in mind.</p>
+
+                    <div class="option-grid">
+                        <label class="option-card">
+                            <input type="radio" name="project" value="Website" required>
+                            <span class="option-icon">🌐</span>
+                            <strong>Website</strong>
+                            <small>Business or portfolio website</small>
+                        </label>
+
+                        <label class="option-card">
+                            <input type="radio" name="project" value="E-commerce">
+                            <span class="option-icon">🛒</span>
+                            <strong>E-commerce</strong>
+                            <small>Online shopping platform</small>
+                        </label>
+
+                        <label class="option-card">
+                            <input type="radio" name="project" value="Mobile App">
+                            <span class="option-icon">📱</span>
+                            <strong>Mobile App</strong>
+                            <small>Android or iOS application</small>
+                        </label>
+
+                        <label class="option-card">
+                            <input type="radio" name="project" value="AI Automation">
+                            <span class="option-icon">🤖</span>
+                            <strong>AI Automation</strong>
+                            <small>Smart AI-powered solutions</small>
+                        </label>
+
+                        <label class="option-card">
+                            <input type="radio" name="project" value="Custom Software">
+                            <span class="option-icon">⚙️</span>
+                            <strong>Custom Software</strong>
+                            <small>Tailored software solutions</small>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="form-step">
+                    <span class="step-number">02 / FEATURES</span>
+                    <h2>What features do you need?</h2>
+                    <p class="step-description">Select all the features you want in your project.</p>
+
+                    <div class="feature-grid">
+                        <label class="feature-option">
+                            <input type="checkbox" name="features" value="User Authentication">
+                            <span>🔐 User Authentication</span>
+                        </label>
+                        <label class="feature-option">
+                            <input type="checkbox" name="features" value="Admin Dashboard">
+                            <span>📊 Admin Dashboard</span>
+                        </label>
+                        <label class="feature-option">
+                            <input type="checkbox" name="features" value="Payment Gateway">
+                            <span>💳 Payment Gateway</span>
+                        </label>
+                        <label class="feature-option">
+                            <input type="checkbox" name="features" value="Database Integration">
+                            <span>🗄️ Database Integration</span>
+                        </label>
+                        <label class="feature-option">
+                            <input type="checkbox" name="features" value="AI Chatbot">
+                            <span>🤖 AI Chatbot</span>
+                        </label>
+                        <label class="feature-option">
+                            <input type="checkbox" name="features" value="API Integration">
+                            <span>🔗 API Integration</span>
+                        </label>
+                        <label class="feature-option">
+                            <input type="checkbox" name="features" value="Analytics">
+                            <span>📈 Analytics</span>
+                        </label>
+                        <label class="feature-option">
+                            <input type="checkbox" name="features" value="Notifications">
+                            <span>🔔 Notifications</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="form-step">
+                    <span class="step-number">03 / BUDGET</span>
+                    <h2>What's your estimated budget?</h2>
+                    <p class="step-description">Choose a comfortable budget range for your project.</p>
+
+                    <div class="budget-options">
+                        <label class="budget-option">
+                            <input type="radio" name="budget" value="₹10,000 – ₹25,000" required>
+                            <span>₹10,000 – ₹25,000</span>
+                        </label>
+                        <label class="budget-option">
+                            <input type="radio" name="budget" value="₹25,000 – ₹50,000">
+                            <span>₹25,000 – ₹50,000</span>
+                        </label>
+                        <label class="budget-option">
+                            <input type="radio" name="budget" value="₹50,000 – ₹1,00,000">
+                            <span>₹50,000 – ₹1,00,000</span>
+                        </label>
+                        <label class="budget-option">
+                            <input type="radio" name="budget" value="Above ₹1,00,000">
+                            <span>Above ₹1,00,000</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- STEP 4 -->
+                <div class="form-step">
+                    <span class="step-number">04 / TIMELINE</span>
+                    <h2>When do you need it?</h2>
+                    <p class="step-description">Select your preferred project delivery timeline.</p>
+
+                    <div class="timeline-options">
+                        <label class="timeline-option">
+                            <input type="radio" name="timeline" value="Within 1 month" required>
+                            <span>⚡</span>
+                            <strong>Within 1 month</strong>
+                        </label>
+                        <label class="timeline-option">
+                            <input type="radio" name="timeline" value="2–3 months">
+                            <span>📅</span>
+                            <strong>2–3 months</strong>
+                        </label>
+                        <label class="timeline-option">
+                            <input type="radio" name="timeline" value="3–6 months">
+                            <span>🗓️</span>
+                            <strong>3–6 months</strong>
+                        </label>
+                        <label class="timeline-option">
+                            <input type="radio" name="timeline" value="Flexible">
+                            <span>🌱</span>
+                            <strong>I'm flexible</strong>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- STEP 5 -->
+                <div class="form-step">
+                    <span class="step-number">05 / YOUR DETAILS</span>
+                    <h2>Let's get in touch.</h2>
+                    <p class="step-description">Share your details to complete your project brief.</p>
+
+                    <div class="contact-fields">
+                        <label>
+                            Full Name
+                            <input type="text" id="name" placeholder="Enter your name" required>
+                        </label>
+
+                        <label>
+                            Email Address
+                            <input type="email" id="email" placeholder="you@example.com" required>
+                        </label>
+
+                        <label>
+                            Phone Number
+                            <input type="tel" id="phone" placeholder="Enter your phone number" pattern="[0-9+() -]{7,20}">
+                        </label>
+
+                        <label>
+                            Tell us more about your idea
+                            <textarea id="description" rows="4" placeholder="Describe your project (optional)"></textarea>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- NAVIGATION -->
+                <div class="form-navigation">
+                    <button type="button" id="prev-btn" class="btn-secondary" hidden>
+                        ← Previous
+                    </button>
+                    <button type="button" id="next-btn" class="btn-primary">
+                        Continue →
+                    </button>
+                    <button type="submit" id="submit-btn" class="btn-primary" hidden>
+                        Generate Project Brief →
+                    </button>
+                </div>
+
+            </form>
+
+            <!-- RESULT -->
+            <section id="result" hidden>
+                <div class="success-icon">✓</div>
+                <span class="eyebrow">YOUR PROJECT BRIEF</span>
+                <h2>Your idea, <span>made clearer.</span></h2>
+                <p class="result-description">Here is a summary of the requirements you provided.</p>
+
+                <div id="summary-content" class="summary-content"></div>
+
+                <div class="estimate-box">
+                    <span>YOUR SELECTED BUDGET</span>
+                    <h2 id="estimated-budget"></h2>
+                    <p id="estimated-timeline"></p>
+                    <small>This is your selected budget and timeline, not a verified project quotation.</small>
+                </div>
+
+                <div class="result-actions">
+                    <button type="button" id="download-btn" class="btn-primary">
+                        Download Project Brief
+                    </button>
+                    <button type="button" id="restart-btn" class="btn-secondary">
+                        Start Again
+                    </button>
+                </div>
+            </section>
+
+        </section>
+
+        <p class="footer-note">
+            Built as an independent prototype for the Cynbit website improvement challenge.
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
